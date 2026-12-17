@@ -1,0 +1,70 @@
+# Claude Code — konfiguracja lokalna (nie commitować, bo zawiera ustawienia użytkownika)
+.claude/settings.json
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+.claude/.credentials.json
+
+# Dane klientów — NIGDY nie commitować do publicznego repo
+projekty/WIP/
+projekty/SHARED/
+projekty/PUBLISHED/
+projekty/ARCHIVED/
+klienci/
+dane-wrazliwe/
+
+# Pliki CAD/BIM — zwykle za duże i często prywatne
+*.rvt
+*.rfa
+*.dwg
+*.dxf
+*.ifc
+*.nwd
+*.nwc
+*.pln
+*.3dm
+
+# Dokumenty wygenerowane roboczo
+*.tmp.pdf
+*.draft.docx
+wygenerowane/
+output/
+tmp/
+
+# Klucze API i sekrety
+.env
+.env.local
+*.key
+*.pem
+credentials.json
+secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logi
+*.log
+logs/
+
+# Archiwa tymczasowe
+*.zip
+*.rar
+*.7z

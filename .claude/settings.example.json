@@ -1,0 +1,30 @@
+{
+  "_comment": "Przykładowa konfiguracja Claude Code dla AEC Claude Starter. Skopiuj do settings.json i dostosuj.",
+  "model": "claude-opus-4-7",
+  "env": {
+    "_comment_env": "Zmienne środowiskowe dla sesji — NIE wklejaj tu kluczy API, użyj swojego systemu zmiennych."
+  },
+  "permissions": {
+    "allow": [
+      "Read(*)",
+      "Grep(*)",
+      "Glob(*)",
+      "Bash(git status)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git branch:*)",
+      "Bash(pdftotext:*)",
+      "PowerShell(Get-ChildItem:*)",
+      "PowerShell(Get-Content:*)"
+    ],
+    "deny": [
+      "Bash(rm -rf:*)",
+      "Bash(git push --force:*)",
+      "Bash(git reset --hard:*)",
+      "PowerShell(Remove-Item -Recurse -Force:*)"
+    ]
+  },
+  "hooks": {
+    "_comment_hooks": "Opcjonalne — pokazuj powiadomienie gdy sesja czeka na reakcję użytkownika."
+  }
+}
