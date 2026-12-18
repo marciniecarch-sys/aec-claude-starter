@@ -1,11 +1,26 @@
-# AEC Claude Starter
+# AEC Claude Starter — DEMO
 
-> **Starter kit dla architektów, inżynierów i wykonawców używających [Claude Code](https://claude.com/claude-code) w codziennej pracy nad projektami budowlanymi.**
-
+[![DEMO](https://img.shields.io/badge/⚠️-DEMO%20%2F%20Showcase-red?style=for-the-badge)](README.md)
+[![Status](https://img.shields.io/badge/status-starter--kit-orange?style=for-the-badge)](README.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Dla branży](https://img.shields.io/badge/branża-AEC-blue)](README.md)
-[![Status](https://img.shields.io/badge/status-starter-orange)](README.md)
 [![Język](https://img.shields.io/badge/język-polski-red)](README.md)
+
+> ## ⚠️ To jest DEMO — showcase, nie produkt
+>
+> **Repo publiczne, pokazowe**, demonstrujące jak może wyglądać starter kit dla branży AEC używającej [Claude Code](https://claude.com/claude-code). **NIE jest to gotowe narzędzie do produkcyjnego użycia.** Każdy dokument wygenerowany przez skille to **szkic** wymagający weryfikacji i podpisu osoby z uprawnieniami.
+>
+> **Dla kogo:**
+> - 🎓 **Do nauki** — jak strukturyzować pracę z Claude Code w AEC
+> - 🧪 **Do eksperymentowania** — fork, edycja, testowanie pomysłów
+> - 📋 **Jako punkt startowy** — pod własny system (po adaptacji)
+>
+> **Nie dla kogo:**
+> - ❌ **Do produkcji „z pudełka"** — wymaga dostosowania pod Twoje biuro / firmę
+> - ❌ **Do podpisywania dokumentów bez weryfikacji** — AI generuje szkic, odpowiedzialność prawna = Twoja
+> - ❌ **Jako jedyne źródło przepisów** — zawsze weryfikuj aktualne brzmienie na [isap.sejm.gov.pl](https://isap.sejm.gov.pl)
+
+**Starter kit dla architektów, inżynierów i wykonawców używających Claude Code w codziennej pracy nad projektami budowlanymi.**
 
 **To nie jest gotowy system produkcyjny.** To zestaw przykładowych skilli, asystentów, szablonów i gotowych referencji do zaadoptowania pod swoje biuro / firmę. Fork, dostosuj, rozbuduj.
 

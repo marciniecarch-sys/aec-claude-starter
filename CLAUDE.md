@@ -1,5 +1,7 @@
 # CLAUDE.md — AEC Claude Starter
 
+> ⚠️ **DEMO / showcase.** Repo pokazowe — nie produkt gotowy do użycia bez adaptacji. Dokumenty generowane w ramach tego systemu to **szkice** wymagające weryfikacji i podpisu osoby z uprawnieniami.
+
 Manifest systemu pracy z Claude Code nad projektami z branży AEC (Architecture, Engineering, Construction). Ten plik jest wczytywany automatycznie na starcie każdej sesji w tym repo.
 
 ---

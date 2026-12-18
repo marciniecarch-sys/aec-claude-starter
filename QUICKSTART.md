@@ -1,5 +1,7 @@
 # QUICKSTART — pierwsze 15 minut z AEC Claude Starter
 
+> ⚠️ **To jest DEMO / showcase.** Repo pokazuje jak może wyglądać starter kit AEC z Claude Code — **nie jest produktem do użycia „z pudełka"**. Każdy wygenerowany dokument to szkic wymagający weryfikacji i podpisu osoby z uprawnieniami.
+
 Ten dokument prowadzi Cię krok po kroku przez pierwsze użycie repo. Po 15 minutach masz działający setup + pierwszy wygenerowany dokument zawodowy. Zero doświadczenia z Claude Code wymagane.
 
 ---
